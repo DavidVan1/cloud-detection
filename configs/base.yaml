@@ -1,0 +1,43 @@
+experiment_name: base
+seed: 42
+
+paths:
+  dataset_index: data/processed/dataset_index.parquet
+  output_dir: outputs
+
+data:
+  in_channels: 13
+  num_classes: 4
+  ignore_index: 255
+  patch_size: 512
+  reflectance_scale: 10000.0
+  augment: true
+  drop_2017: true
+  max_train_samples: null
+  max_val_samples: null
+
+embeddings:
+  mode: none               # none | real | random | shuffled
+  dim: 64
+  include_valid_mask: true
+
+model:
+  type: baseline           # baseline | early_fusion | mid_fusion
+  encoder_name: resnet34   # resnet34 | mobilenet_v2
+  encoder_weights: null
+  emb_proj_dim: 32
+  fusion_op: film          # film | concat (for mid_fusion)
+  modality_dropout_p: 0.15
+
+train:
+  epochs: 50
+  batch_size: 16
+  num_workers: 4
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  ce_weight: 1.0
+  dice_weight: 1.0
+  lr_factor: 0.5
+  lr_patience: 3
+  early_stopping_patience: 10
+  amp: true
