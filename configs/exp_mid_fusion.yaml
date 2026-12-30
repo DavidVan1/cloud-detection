@@ -1,0 +1,12 @@
+base_config: base.yaml
+experiment_name: mid_fusion_film_alphaearth_y_minus_1
+
+embeddings:
+  mode: real
+
+model:
+  type: mid_fusion
+  encoder_name: resnet34
+  emb_proj_dim: 32
+  fusion_op: film
+  modality_dropout_p: 0.15
