@@ -11,7 +11,7 @@ build/
 .ipynb_checkpoints/
 
 data/
-models/
+checkpoints/
 outputs/
 *.tif
 *.tiff
