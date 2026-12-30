@@ -1,0 +1,10 @@
+base_config: base.yaml
+experiment_name: early_fusion_alphaearth_y_minus_1
+
+embeddings:
+  mode: real
+
+model:
+  type: early_fusion
+  encoder_name: resnet34
+  modality_dropout_p: 0.15
