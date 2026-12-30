@@ -1,0 +1,12 @@
+base_config: base.yaml
+experiment_name: ablation_shuffled_embeddings
+
+embeddings:
+  mode: shuffled
+
+model:
+  type: mid_fusion
+  encoder_name: resnet34
+  emb_proj_dim: 32
+  fusion_op: film
+  modality_dropout_p: 0.15
