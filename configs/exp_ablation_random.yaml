@@ -1,0 +1,12 @@
+base_config: base.yaml
+experiment_name: ablation_random_embeddings
+
+embeddings:
+  mode: random
+
+model:
+  type: mid_fusion
+  encoder_name: resnet34
+  emb_proj_dim: 32
+  fusion_op: film
+  modality_dropout_p: 0.15
