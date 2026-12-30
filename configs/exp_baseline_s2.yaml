@@ -1,0 +1,9 @@
+base_config: base.yaml
+experiment_name: baseline_s2_resnet34
+
+embeddings:
+  mode: none
+
+model:
+  type: baseline
+  encoder_name: resnet34
